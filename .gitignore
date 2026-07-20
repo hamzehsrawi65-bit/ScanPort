@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Images (test captures)
+capture_*.png
+
+# IDE
+.idea/
+.vscode/
+
+# Database
+*.db
+main-repo/
+
+VW (ID.4).txt
